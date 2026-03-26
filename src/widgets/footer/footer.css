@@ -1,0 +1,149 @@
+.footerContain {
+  margin-top: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 48px;
+  width: 100vw;
+  height: 220px;
+  backdrop-filter: blur(30px);
+}
+
+.topFooterContent {
+  display: flex;
+  gap: 655px;
+  padding-top: 30px;
+  justify-content: center;
+}
+
+.footerList {
+  display: flex;
+  gap: 45px;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+  color: white;
+}
+
+.lowerFooterContent {
+  display: flex;
+  gap: 730px;
+}
+
+.lowerFooterContent {
+  color: white;
+  font-size: 14px;
+  line-height: 24px;
+}
+
+.networks {
+  display: flex;
+  gap: 15px;
+}
+
+.networks img:hover {
+  cursor: pointer;
+}
+
+.lightLogo img {
+  width: 70px;
+  height: 70px;
+}
+
+
+/* ================= */
+/* MOBILE ADAPTIVE FOR FOOTER */
+/* ================= */
+
+@media (max-width: 1024px) {
+
+  .footerContain {
+    gap: 32px;
+    height: auto;
+    padding: 30px 20px;
+  }
+
+  .topFooterContent {
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 20px;
+  }
+
+  .footerList {
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 14px;
+  }
+
+  .lowerFooterContent {
+    flex-direction: column;
+    gap: 15px;
+    font-size: 13px;
+  }
+
+  .networks {
+    gap: 10px;
+  }
+
+  .lightLogo img {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .footerContain {
+    gap: 24px;
+    padding: 20px 15px;
+  }
+
+  .footerList {
+    font-size: 13px;
+    gap: 15px;
+  }
+
+  .lowerFooterContent {
+    font-size: 12px;
+    gap: 12px;
+  }
+
+  .lightLogo img {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .footerContain {
+    gap: 16px;
+    padding: 15px 10px;
+  }
+
+  .topFooterContent,
+  .lowerFooterContent {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .footerList {
+    font-size: 12px;
+    gap: 10px;
+  }
+
+  .lowerFooterContent {
+    font-size: 11px;
+    gap: 8px;
+  }
+
+  .lightLogo img {
+    width: 45px;
+    height: 45px;
+  }
+
+  .networks {
+    gap: 8px;
+  }
+}

@@ -1,0 +1,200 @@
+@import url("https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Bai Jamjuree", sans-serif;
+  /* Добавляем плавность для ВСЕХ элементов */
+  transition:
+    color 0.6s ease,
+    background 0.8s ease,
+    filter 0.6s ease,
+    box-shadow 0.6s ease;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(circle at center, #0a0a0a 0%, #000000 100%)
+    no-repeat fixed;
+  background-color: #000;
+  min-height: 100vh;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* ЗВЕЗДЫ */
+body::before {
+  content: "";
+  position: fixed;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background-image:
+    radial-gradient(1.5px 1.5px at 25px 45px, #fff, rgba(0, 0, 0, 0)),
+    radial-gradient(2px 2px at 100px 150px, #ffdada, rgba(0, 0, 0, 0)),
+    /* чуть красноватый */
+    radial-gradient(1.5px 1.5px at 200px 300px, #eee, rgba(0, 0, 0, 0)),
+    radial-gradient(1px 1px at 350px 100px, #fff, rgba(0, 0, 0, 0)),
+    /* Усилил красный: сменил оранжевый #ff6600 на более глубокий красный #ff3300 */
+    radial-gradient(2.5px 2.5px at 400px 350px, #ff3300f4, rgba(255, 30, 30, 0)),
+    radial-gradient(
+      1.5px 1.5px at 550px 250px,
+      #ffcccc,
+      rgba(0, 0, 0, 0)
+    ); /* мягкий розовый */
+  background-size: 300px 300px;
+  opacity: 0.8;
+  z-index: -1;            
+  pointer-events: none;
+  animation: rotateSky 50s linear infinite;
+}
+
+@keyframes rotateSky {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* --- ТЕМА ALERT (RED) --- */
+
+body.alert-mode {
+  background: radial-gradient(circle at center, #2b0000 0%, #000000 100%)
+    no-repeat fixed !important;
+}
+
+/* Возвращаем твой крутой перекрас всего текста */
+body.alert-mode,
+body.alert-mode * {
+  color: #ff0000 !important;
+}
+
+body.alert-mode::before {
+  animation: rotateSky 50s linear infinite !important;
+  filter: hue-rotate(300deg) brightness(1.2) !important;
+}
+
+body.alert-mode .issLogo {
+  filter: drop-shadow(0 0 25px rgba(255, 4, 0, 0.7));
+  animation: pulseAlert 1.5s infinite alternate;
+}
+
+@keyframes pulseAlert {
+  from {
+    transform: scale(1);
+    opacity: 1;
+  }
+  to {
+    transform: scale(1.05);
+    opacity: 0.8;
+  }
+}
+
+/* --- ТЕМА NEBULA (PURPLE) --- */
+
+body.nebula-mode {
+  background: radial-gradient(circle at center, #1a0033 0%, #000510 100%)
+    no-repeat fixed !important;
+}
+
+/* Возвращаем твой крутой перекрас в фиолетовый */
+body.nebula-mode,
+body.nebula-mode * {
+  color: #e0b0ff !important;
+}
+
+body.nebula-mode::before {
+  filter: hue-rotate(180deg) blur(0.5px) !important;
+  animation: rotateSky 50s linear infinite !important;
+  opacity: 1;
+}
+
+body.nebula-mode .issLogo {
+  filter: drop-shadow(0 0 20px rgba(138, 43, 226, 0.8));
+}
+
+/* Исключение для кнопок */
+body.nebula-mode button,
+body.alert-mode button {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border: 1px solid currentColor !important;
+}
+
+/* ========================= */
+/* TABLET */
+/* ========================= */
+
+@media (max-width: 1024px) {
+  body {
+    font-size: 15px;
+  }
+
+  body::before {
+    opacity: 0.6;
+    background-size: 250px 250px;
+  }
+}
+
+
+/* ========================= */
+/* MOBILE */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+  body {
+    font-size: 14px;
+    padding: 0 12px;
+  }
+
+  /* уменьшаем звёзды чтобы не лагало */
+  body::before {
+    background-size: 200px 200px;
+    opacity: 0.5;
+  }
+
+  .issLogo {
+    max-width: 180px;
+    height: auto;
+  }
+
+  button {
+    width: 100%;
+    max-width: 300px;
+    padding: 10px;
+    font-size: 14px;
+  }
+}
+
+
+/* ========================= */
+/* SMALL PHONES */
+/* ========================= */
+
+@media (max-width: 480px) {
+
+  body {
+    font-size: 13px;
+    padding: 0 10px;
+  }
+
+  .issLogo {
+    max-width: 150px;
+  }
+
+  button {
+    font-size: 13px;
+    padding: 9px;
+  }
+
+  body::before {
+    background-size: 150px 150px;
+    opacity: 0.4;
+  }
+
+}

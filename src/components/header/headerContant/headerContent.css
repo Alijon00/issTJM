@@ -1,0 +1,141 @@
+.aboutIss  {
+  font-family: Bai Jamjuree;
+  font-size: 30px;
+  line-height: 64px;
+  color: yellow;
+}
+
+.aboutIssContain {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  color: yellow;
+}
+
+.headerContent {
+  display: flex;
+  flex-direction: column;
+  margin-left: 50px;
+  gap: 100px;
+}
+
+.mainSection {
+  margin-top: 200px;
+  margin-left: 170px;
+  display: flex;
+  align-items: center;
+  gap: 150px;
+}
+
+
+.issLogoContainer {
+  position: relative;
+  width: 300px; 
+  height: 300px;
+}
+
+.issLogo{
+  width: 400px;
+  height: 400px;
+}
+
+/* ================= */
+/* TABLET */
+/* ================= */
+
+@media (max-width: 1024px) {
+
+  .mainSection {
+    margin-left: 60px;
+    gap: 80px;
+  }
+
+  .headerContent {
+    margin-left: 30px;
+    gap: 70px;
+  }
+
+  .issLogo {
+    width: 300px;
+    height: 300px;
+  }
+
+}
+
+
+/* ================= */
+/* MOBILE */
+/* ================= */
+
+@media (max-width: 768px) {
+
+  .mainSection {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    margin-top: 120px;
+    margin-left: 0;
+    gap: 60px;
+  }
+
+  .headerContent {
+    margin-left: 0;
+    gap: 40px;
+    align-items: center;
+  }
+
+  .aboutIss {
+    font-size: 22px;
+    line-height: 40px;
+  }
+
+  .aboutIssContain {
+    gap: 25px;
+    padding: 0 20px;
+  }
+
+  .issLogoContainer {
+    width: 220px;
+    height: 220px;
+  }
+
+  .issLogo {
+    width: 240px;
+    height: 240px;
+  }
+
+}
+
+
+/* ================= */
+/* SMALL PHONES */
+/* ================= */
+
+@media (max-width: 480px) {
+
+  .aboutIss {
+    font-size: 18px;
+    line-height: 32px;
+  }
+
+  .aboutIssContain {
+    gap: 20px;
+  }
+
+  .mainSection {
+    margin-top: 90px;
+    gap: 40px;
+  }
+
+  .issLogoContainer {
+    width: 180px;
+    height: 180px;
+  }
+
+  .issLogo {
+    width: 200px;
+    height: 200px;
+  }
+
+}
